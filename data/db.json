@@ -1,0 +1,26 @@
+{
+  "blogs": [
+    {
+      "title": "i will make it ",
+      "message": "I the God almighty Jesus Christ will ",
+      "timestamp": "10:48",
+      "date": "2026-05-14",
+      "id": "Kc1DplzxC5g"
+    },
+    {
+      "title": "Doing church chores",
+      "message": "cleaning , washing and stuffs",
+      "timestamp": "14:56",
+      "date": "2026-05-19",
+      "id": "UqJp6sw9mow"
+    },
+    {
+      "title": "i want to go to the supermarket today",
+      "message": "lorem ipsum dolar sit ames de consecteur",
+      "timestamp": "12:00",
+      "date": "2026-05-18",
+      "id": "dmj4TgG-lgg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
