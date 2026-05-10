@@ -3,7 +3,7 @@ import React, { useEffect, useState } from 'react'
 const useFetch = (url) => {
   const [data, setdata] = useState(null)
   const [loading, setisloading] = useState(true)
-  const [error, seterror] = useState(false)
+  const [error, seterror] = useState(null)
  
 
   useEffect(() => {
@@ -21,7 +21,7 @@ const useFetch = (url) => {
     seterror(false)
   })
   .catch(err => {
-    if(err.name === 'controller') {
+    if(err.name === 'AbortError') {
       console.log('Fetched Aborted')
     } else {
     seterror(err.message)

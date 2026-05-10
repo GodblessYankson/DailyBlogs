@@ -5,7 +5,7 @@ const Home = () => {
   const {data:blogs, loading, error} = useFetch('http://localhost:8000/blogs')
   console.log(error)
   return (
-    <div>
+    <div >
        {loading && <p>Loading.....</p> }
        {error && <p>{error}</p>}
        {blogs && <BlogList blogs={blogs}/>}

@@ -1,10 +1,10 @@
 {
   "blogs": [
     {
-      "title": "i will make it ",
-      "message": "I the God almighty Jesus Christ will ",
-      "timestamp": "10:48",
-      "date": "2026-05-14",
+      "title": "i am making changes to see if will work",
+      "message": "making a new changes",
+      "timestamp": "20:03",
+      "date": "2026-05-12",
       "id": "Kc1DplzxC5g"
     },
     {
@@ -15,11 +15,18 @@
       "id": "UqJp6sw9mow"
     },
     {
-      "title": "i want to go to the supermarket today",
-      "message": "lorem ipsum dolar sit ames de consecteur",
-      "timestamp": "12:00",
-      "date": "2026-05-18",
+      "title": "I have editted the blogs",
+      "message": "lorem ipsum dolor sit amens",
+      "timestamp": "15:46",
+      "date": "2026-05-05",
       "id": "dmj4TgG-lgg"
+    },
+    {
+      "title": "I am adding a new blog ",
+      "message": "I am adding to new blog to make new changes in the blog list in all ways ",
+      "timestamp": "20:02",
+      "date": "2026-05-18",
+      "id": "n-owJPGoJAM"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

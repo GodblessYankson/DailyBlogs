@@ -24,14 +24,13 @@ const BlogDetails = () => {
         {blogs && (
             <div>
                 <p>{blogs.title}</p>
-                <p>{blogs.body}</p>
-                <p>{blogs.author}</p>
+                <p>{blogs.message}</p>
                 <p>{blogs.timestamp}</p>
                 <p>{blogs.date}</p>
                 <button onClick={handleDelete}>Delete</button>
               {loading && <button onClick={handleDelete}>Deleting</button>}
             </div>
-        )}
+        )} 
     </div>
   )
 }
