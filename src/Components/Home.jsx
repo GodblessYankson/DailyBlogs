@@ -1,9 +1,10 @@
 import BlogList from "./BlogList"
 import useFetch from "./useFetch"
+import api from '../config'
 
 const Home = () => {
-  const {data:blogs, loading, error} = useFetch('http://localhost:8000/blogs')
-  console.log(error)
+  const {data:blogs, loading, error} = useFetch(`${api}/blogs`)
+
   return (
     <div >
        {loading && <p>Loading.....</p> }

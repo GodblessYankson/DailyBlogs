@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
+import api from '../config'
 
 const Editforms = () => {
 
@@ -18,7 +19,7 @@ const Editforms = () => {
 
     const blogs = {title, message, timestamp, date}
 
-    fetch('http://localhost:8000/blogs/' + id, {
+    fetch(`${api}/blogs/` + id, {
       method: 'PATCH',
       headers: {"Content-Type":"application/json"},
       body: JSON.stringify(blogs)

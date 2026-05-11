@@ -1,9 +1,9 @@
 {
   "blogs": [
     {
-      "title": "i am making changes to see if will work",
-      "message": "making a new changes",
-      "timestamp": "20:03",
+      "title": "i am testing the blog",
+      "message": "i have the necessary changes",
+      "timestamp": "19:29",
       "date": "2026-05-12",
       "id": "Kc1DplzxC5g"
     },
@@ -22,11 +22,11 @@
       "id": "dmj4TgG-lgg"
     },
     {
-      "title": "I am adding a new blog ",
-      "message": "I am adding to new blog to make new changes in the blog list in all ways ",
-      "timestamp": "20:02",
-      "date": "2026-05-18",
-      "id": "n-owJPGoJAM"
+      "title": "Adding a new blogs",
+      "message": "Adding new blog in the system for testing",
+      "timestamp": "08:28",
+      "date": "2026-05-13",
+      "id": "nXh8qNSyqbs"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

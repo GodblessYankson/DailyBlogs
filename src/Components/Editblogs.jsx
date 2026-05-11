@@ -1,6 +1,7 @@
 import React from 'react'
 import useUpdate from './useUpdate'
 import { useParams } from 'react-router-dom'
+import api from '../config'
 
 const Editblogs = () => {
     const {id} = useParams()
@@ -14,7 +15,7 @@ const Editblogs = () => {
             body: "New body"
         }
         update(
-            'http://localhost:8000/blogs/' + id,
+            `${api}/blogs/` + id,
             updatedBlog
         )
     }

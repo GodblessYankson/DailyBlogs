@@ -1,27 +1,31 @@
 import React from 'react'
 import { useParams, useNavigate} from 'react-router-dom'
 import useFetch from './useFetch'
+import api from '../config'
 
 const BlogDetails = () => {
 
     const navigate = useNavigate()
+
     const handleDelete = (e) => {
-        fetch('http://localhost:8000/blogs/' + id, {
+        fetch(`${api}/blogs/` + id, {
             method: 'DELETE'
             })
             .then(() => {
                 navigate('/')
-            })
-            
+            })         
     }
+    
     const {id} = useParams()
-    const {data:blogs, loading, error} = useFetch('http://localhost:8000/blogs/' + id)
+
+    const {data:blogs, loading, error} = useFetch(`${api}/blogs/` + id)
 
   return (
     <div>
         {loading && <p>Loading.....</p> }
         {error && <p>{error}</p>}
-        {blogs && (
+        {blogs && 
+        (
             <div>
                 <p>{blogs.title}</p>
                 <p>{blogs.message}</p>

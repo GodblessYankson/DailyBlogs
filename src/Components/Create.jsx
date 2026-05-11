@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import useFetch from './useFetch'
 import { useNavigate, useParams } from 'react-router-dom'
+import api from '../config'
 
 const Create = () => {
  
@@ -20,7 +21,8 @@ const Create = () => {
     const blogs = {title, message, timestamp, date}
     console.log(blogs)
 
-    fetch('http://localhost:8000/blogs', {
+
+    fetch(`${api}/blogs`, {
       method: 'POST',
       headers:{"Content-Type":"application/json"},
       body: JSON.stringify(blogs)
@@ -36,7 +38,7 @@ const Create = () => {
   return (
       
        <div className='max-w-150 mx-auto border- border-red-400 outline-0 shadow-2xl rounded-2xl py-4 px-4  my-10'>
-           <p className='font-bold text-2xl tracking-wider mb-4'>Add a blog</p>
+           <p className='font-bold text-2xl tracking-wider mb-4 text-center'>Add a blog</p>
          <form> 
         <div className='flex flex-col space-y-1'>
           <label htmlFor="" className='text-xl font-semibold tracking-wider'>Title</label>
@@ -54,8 +56,8 @@ const Create = () => {
           <label htmlFor="Day" className='text-xl font-semibold tracking-wider'>Day</label>
           <input type="date" className='border border-gray-400 outline-none focus:ring-2 focus:ring-red-300  p-3 rounded-xl focus:shadow-2xl' required value={date} onChange={(e) => setDate(e.target.value)}/>
         </div>
-       <div >
-         <button type="submit" onClick={handleSend} className='block'>Send</button>
+       <div className='m-3' >
+         <button type="submit" onClick={handleSend} className='block w-full bg-red-400 hover:bg-red-500 shadow-2xl text-2xl font-semibold text-white rounded-2xl'>Send</button>
 
        </div>
     </form>

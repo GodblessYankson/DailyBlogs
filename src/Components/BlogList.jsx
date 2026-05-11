@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { MdOutlineDeleteOutline } from "react-icons/md";
 import { IoAddOutline } from "react-icons/io5";
 import useDelete from './useDelete';
-
+import api from '../config'
 
 const BlogList = ({blogs}) => {
 
@@ -13,7 +13,7 @@ const BlogList = ({blogs}) => {
  
   const navigate = useNavigate()
   return (
-    <div className='my-3 md:my-5'>
+    <div className='my-3 md:my-5'> 
       <div>
        {
         blogs.map((blog) => (
@@ -21,7 +21,7 @@ const BlogList = ({blogs}) => {
                     <Link to={`/blogdetails/${blog.id}`}>
                 <div>
                    <p className='font-semibold text-xl capitalize tracking-wide'>{blog.title}</p>
-                <div className='flex  justify-between items-center gap-5'>
+                <div className='flex  justify-between items-center gap-2 md:gap-5'>
                   <p className='text-gray-600 font-medium '>Day: {blog.date}</p>
                   <p className='text-gray-600 font-medium '>Time: {blog.timestamp}</p>
                 </div>
@@ -32,7 +32,7 @@ const BlogList = ({blogs}) => {
 
                   <div onMouseEnter={() => sethoverDeleteId(blog.id)} onMouseLeave={() => sethoverDeleteId(null)}>
 
-                    <button onClick={() => deleteItem(`http://localhost:8000/blogs/${blog.id}`)}>
+                    <button onClick={() => deleteItem(`${api}/blogs/${blog.id}`)}>
                      <MdOutlineDeleteOutline className='text-4xl rounded-md border  font-bold hover:text-red-400' />   
 
                   </button>
@@ -43,8 +43,8 @@ const BlogList = ({blogs}) => {
 
                   <div onMouseEnter={() => sethoverUpdateId(blog.id)} onMouseLeave={() => sethoverUpdateId(null)}>
                     <Link to={`/edit/${blog.id}`}>
-                       <IoAddOutline className='text-4xl rounded-md border  font-bold hover:text-red-400' onClick={() => (`http://localhost:8000/blogs/${blog.id}`) } />
-                  </Link>
+                       <IoAddOutline className='text-4xl rounded-md border  font-bold hover:text-red-400' onClick={() => (`${api}/blogs/${blog.id}`) } />
+                    </Link>
 
                   {hoverUpdateId === blog.id && (<span className='absolute top-[90%] left-0 md:left-12 bg-black text-white p-2 rounded-md'>Update</span>)}
 

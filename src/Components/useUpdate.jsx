@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 
 const useUpdate = () => {
+    
     const [isloading, setIsloading] = useState(false)
     const [error, seterror] = useState('')
     const [blogs, setblogs] = useState('')
